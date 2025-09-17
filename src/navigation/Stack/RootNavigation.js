@@ -37,7 +37,7 @@ export default function RootNavigation() {
   }
 
   return (
-    <NavigationContainer>
+    <NavigationContainer >
       {token ? <AppStack /> : <AuthStack />}
     </NavigationContainer>
   );

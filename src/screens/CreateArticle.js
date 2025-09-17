@@ -29,7 +29,7 @@ const CreateArticle = () => {
   };
 
   return (
-    <SafeAreaView>
+    <SafeAreaView style={{top:30}}>
       <View style={styles.row}>
         <Text style={styles.text}>Create a new article...</Text>
         <TouchableOpacity onPress={() => navigation.goBack()} style={styles.x}>
@@ -73,7 +73,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     width: '90%',
     borderRadius: 15,
-    height: 300,
+    height: 400,
     margin: 10,
     textAlignVertical: 'top',
     padding: 8,

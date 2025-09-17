@@ -8,7 +8,7 @@ import CreateArticle from "../../screens/CreateArticle";
 const HomeStack = createNativeStackNavigator();
 
 const HomeStackScreen = () => (
-  <HomeStack.Navigator>
+  <HomeStack.Navigator screenOptions={{headerShown:false}}>
     <HomeStack.Screen name="Home" component={HomePage} options={{ title: "Home" }} />
     <HomeStack.Screen name="ArticlePage" component={ArticleDetail} options={{ title: "Article" }} />
     <HomeStack.Screen name="Comment" component={Comment} options={{ title: "Comments" }} />

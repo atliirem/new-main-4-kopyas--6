@@ -20,7 +20,8 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.irematli13.todoAp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -29,6 +30,9 @@
       "eas": {
         "projectId": "d66c195a-762f-48f2-b1fa-9eb6be184dcf"
       }
-    }
+    },
+    "plugins": [
+      "expo-font"
+    ]
   }
 }

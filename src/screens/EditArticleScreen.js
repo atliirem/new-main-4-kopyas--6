@@ -84,7 +84,7 @@ const EditArticleScreen = () => {
    
       <TouchableOpacity style={styles.button}
        onPress={handleSave}>
-        <Text style={styles.text}> ✔Save  </Text>
+        <Text style={styles.text}> Save  </Text>
       </TouchableOpacity>
       <DeleteButton slug={slug}/>
     </View>

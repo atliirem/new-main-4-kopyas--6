@@ -6,7 +6,7 @@ import { ActivityIndicator, View } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 
 
-export default function AppLayout({ children }) {
+const AppLayout=({ children })=> {
   const dispatch = useDispatch();
   const navigation= useNavigation();
   const [loading, setLoading] = useState(true);
@@ -36,3 +36,5 @@ export default function AppLayout({ children }) {
 
   return children;
 }
+
+export default AppLayout;

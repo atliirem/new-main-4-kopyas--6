@@ -13,7 +13,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { useNavigation } from "@react-navigation/native";
 
 
-export default function FavoriteArticles() {
+const FavoriteArticles=()=> {
   const navigation= useNavigation()
   const dispatch = useDispatch();
   const username = useSelector((s) => s.profile?.user?.username);
@@ -80,6 +80,7 @@ export default function FavoriteArticles() {
     </View>
   );
 }
+export default FavoriteArticles;
 
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: "#fff", paddingTop: 30, justifyContent: 'center',  },
@@ -104,7 +105,7 @@ const styles = StyleSheet.create({
   },
   title: { fontSize: 20, fontWeight: "600",  margin: 5,},
   author: { color: "#666", marginTop: 2, fontSize: 17 },
-  info: { textAlign: "center", color: "#777", marginTop: 20 },
+  info: { textAlign: "center", color: "#777", marginTop: 100 },
   newbutton:{
     justifyContent: 'center',
     alignItems: 'center',

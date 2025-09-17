@@ -6,7 +6,7 @@ import { logout } from '../redux/Slice/AuthSlice';
 import { useNavigation } from '@react-navigation/native';
 import { Ionicons } from '@expo/vector-icons';
 
-export default function LogoutButton() {
+const LogoutButton=()=> {
   const dispatch = useDispatch();
   const navigation = useNavigation();
 
@@ -38,3 +38,5 @@ export default function LogoutButton() {
     </TouchableOpacity>
   );
 }
+
+export default LogoutButton;

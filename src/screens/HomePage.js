@@ -15,6 +15,7 @@ import { getAllArticles } from "../../api";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import { onShare } from "../components/ShareExample";
 import { Image } from "react-native";
+import { SafeAreaView } from "react-native";
 
 
 const HomePage = () => {
@@ -49,6 +50,7 @@ const HomePage = () => {
     );
 
   return (
+    <SafeAreaView style={{flex:1, padding:10,}}>
     <View style={styles.screen}>
       <Image style={styles.image}
        source={require('../../assets/image/logo.png')}/>
@@ -110,6 +112,7 @@ const HomePage = () => {
         )}
       />
     </View>
+    </SafeAreaView>
   );
 };
 
